@@ -39,3 +39,4 @@ When accessing a file, the access date stays the same, however on windows xp and
 * The NTFS file system delays updates to the last access time for a file by up to 1 hour after the last access
 
 <img width="637" height="215" alt="image" src="https://github.com/user-attachments/assets/2218684f-fe1e-4b02-9080-4c7ee5c96133" />
+

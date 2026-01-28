@@ -1,4 +1,6 @@
-### NTFS
+### File Operations
+
+### Intro
 
 NTFS stores two sets of timestamps for each file in different attributes within the Master File Table (MFT). Both contain MACB/MACE timestamps (Modified, Accessed, Changed, Born/Created) but they serve different purposes and have different forensic value
 
@@ -52,3 +54,25 @@ When accessing a file, the access date stays the same, however on windows xp and
 > Copy
 >
 > Rename
+
+#### $STANDARD_INFORMATION and $FILE_NAME
+
+What modified when cheat sheet
+
+<img width="743" height="531" alt="image" src="https://github.com/user-attachments/assets/9c13e007-6885-4b1e-9a65-89b3bb573236" />
+
+
+### Timezones
+
+#### Intro
+
+Timestamps play a major role in forensic investigation
+* Report the date and time an activity took place
+* Build timeline of events
+
+The standard formats for most timestamps include:
+* YYYY-MM-DD hh:mm:ss
+* MM-DD-YYYY hh:mm:ss
+* "Month" DD, YYYY, hh:mm:ss
+
+* 24h Universal Time Coordinated (UTC)

@@ -40,3 +40,15 @@ When accessing a file, the access date stays the same, however on windows xp and
 
 <img width="637" height="215" alt="image" src="https://github.com/user-attachments/assets/2218684f-fe1e-4b02-9080-4c7ee5c96133" />
 
+#### Entry Modified Timestamp
+
+* Changes for every operation
+> Creation
+>
+> Modification
+>
+> Access
+>
+> Copy
+>
+> Rename
